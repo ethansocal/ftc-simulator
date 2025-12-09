@@ -6,7 +6,7 @@
 [ext_resource type="PackedScene" uid="uid://75b00sqxnmjq" path="res://blend files/Red Goal.blend" id="4_tbgi4"]
 [ext_resource type="PackedScene" uid="uid://cft26ptjsstly" path="res://blend files/Perimeter Tape.blend" id="5_tefeu"]
 [ext_resource type="VoxelGIData" uid="uid://c67d4kn4o3hqu" path="res://bakes/main.VoxelGI_data.res" id="6_tefeu"]
-[ext_resource type="PackedScene" uid="uid://gwvt08vn0w0d" path="res://robot.tscn" id="7_tipki"]
+[ext_resource type="PackedScene" uid="uid://gwvt08vn0w0d" path="res://scenes/robot.tscn" id="7_tipki"]
 
 [sub_resource type="StandardMaterial3D" id="StandardMaterial3D_choun"]
 albedo_texture = ExtResource("2_tefeu")
