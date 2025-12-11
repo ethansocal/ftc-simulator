@@ -3,13 +3,13 @@
 importer="scene"
 importer_version=1
 type="PackedScene"
-uid="uid://q2r3kiqievou"
-path="res://.godot/imported/Perimeter Tape.blend-ed0f9d08964b57b7a37f1dfb4dcf2e96.scn"
+uid="uid://d3o8u2ytwwmv4"
+path="res://.godot/imported/Robot Model.blend-5e57faf877133697f541c3f3e17814a2.scn"
 
 [deps]
 
-source_file="res://Perimeter Tape.blend"
-dest_files=["res://.godot/imported/Perimeter Tape.blend-ed0f9d08964b57b7a37f1dfb4dcf2e96.scn"]
+source_file="res://blend files/Robot Model.blend"
+dest_files=["res://.godot/imported/Robot Model.blend-5e57faf877133697f541c3f3e17814a2.scn"]
 
 [params]
 
@@ -48,6 +48,7 @@ blender/meshes/colors=false
 blender/meshes/uvs=true
 blender/meshes/normals=true
 blender/meshes/export_geometry_nodes_instances=false
+blender/meshes/gpu_instances=false
 blender/meshes/tangents=true
 blender/meshes/skins=2
 blender/meshes/export_bones_deforming_mesh_only=false
